@@ -282,7 +282,6 @@
         (ok true)
     )
 )
-
 ;; Cleanup expired payments (anyone can call)
 (define-public (cleanup-expired-payment (payment-id uint))
     (let
