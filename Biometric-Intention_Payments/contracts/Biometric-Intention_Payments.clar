@@ -206,7 +206,6 @@
         (ok payment-id)
     )
 )
-
 ;; Execute payment with biometric validation
 (define-public (execute-payment 
     (payment-id uint) 
