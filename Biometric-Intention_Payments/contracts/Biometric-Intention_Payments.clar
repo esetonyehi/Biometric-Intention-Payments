@@ -104,7 +104,6 @@
 (define-read-only (is-validator (validator principal))
     (default-to false (map-get? authorized-validators validator))
 )
-
 ;; Biometric template management
 (define-public (register-biometric-template (template-hash (buff 32)))
     (begin
