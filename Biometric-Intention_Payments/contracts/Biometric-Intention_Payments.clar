@@ -150,7 +150,6 @@
         (ok true)
     )
 )
-
 ;; Payment intention creation
 (define-public (create-payment-intention 
     (recipient principal) 
