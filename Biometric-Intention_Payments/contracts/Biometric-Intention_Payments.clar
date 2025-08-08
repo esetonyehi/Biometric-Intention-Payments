@@ -319,7 +319,6 @@
         (ok true)
     )
 )
-
 ;; Time advancement function (for testing and progression)
 (define-public (advance-time (units uint))
     (begin
