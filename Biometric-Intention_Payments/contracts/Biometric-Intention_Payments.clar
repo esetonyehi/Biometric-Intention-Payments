@@ -82,7 +82,6 @@
         })
     )
 )
-
 ;; Authorization functions
 (define-public (add-validator (validator principal))
     (begin
